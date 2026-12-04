@@ -3,7 +3,7 @@ title: Honorlock Check
 ---
 
 
-# Honorlock check practice problems
+# Honorlock-check practice problems
 
 ---
 
