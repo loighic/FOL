@@ -16,7 +16,7 @@ These are optional.
 1 Az(Pz <-> Tz) :|-: Pe <-> Te
 2 Lc :|-: EzLz
 3 Fa & Ma :|-: Ex(Fx & Mx)
-4 AxQx & (Pa -> Sb) :|-: AzQz
+4 Ax(Qx & Mx) & (Pa -> Sb) :|-: AzQz
 ~~~
 
 <p>&copy; <script>document.write(new Date().getFullYear())</script> Gregory Scott Johnson</p>
