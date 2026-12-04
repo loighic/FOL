@@ -7,7 +7,7 @@ title: Honorlock Check
 
 ---
 
-These are optional.
+These are optional. :)
 
 ---
 
