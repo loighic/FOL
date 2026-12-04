@@ -15,13 +15,13 @@ For the proofs in FOL, use A for the universal quantifier (&forall;) and E for t
 
 ---
 
-~~~{.ProofChecker .JohnsonSL options="fonts tabindent" guides="fitch" points="20" late-credit="20"}
+~~~{.ProofChecker .JohnsonSL options="fonts tabindent" guides="fitch" points="20" late-credit="15"}
 1 N <-> Q, ~Q :|-: ~N
 ~~~
 
 Notice that the main logical operator in &not;(P &rarr; Q) is the &not;. Hence, you can't use the conditional introduction rule to get the conclusion. 
 
-~~~{.ProofChecker .JohnsonSL options="fonts tabindent" guides="fitch" points="20" late-credit="20"}
+~~~{.ProofChecker .JohnsonSL options="fonts tabindent" guides="fitch" points="20" late-credit="15"}
 2 P & ~Q :|-: ~(P -> Q)
 ~~~
 
@@ -41,14 +41,14 @@ Notice that the main logical operator in &not;(P &rarr; Q) is the &not;. Hence, 
 
 ## FOL main problems
 
-~~~{.ProofChecker .ForallxQLPlus options="fonts tabindent" guides="fitch" points="10" late-credit="10"}
+~~~{.ProofChecker .ForallxQLPlus options="fonts tabindent" guides="fitch" points="10" late-credit="7"}
 8 Ax(Fx -> Gx), Fa :|-: Ex(Fx & Gx)
 |1.Ax(Fx -> Gx)	:PR
 |2.Fa		:PR
 |3.Fa -> Ga	:AE 1
 ~~~
 
-~~~{.ProofChecker .ForallxQLPlus options="fonts tabindent" guides="fitch" points="20" late-credit="20"}
+~~~{.ProofChecker .ForallxQLPlus options="fonts tabindent" guides="fitch" points="20" late-credit="15"}
 9 (Fa v Qc) -> AxGx, AxFx :|-: Ex(Gx v Px)
 |1.(Fa v Qc) -> AxGx	:PR
 |2.AxFx			:PR
@@ -58,7 +58,7 @@ Notice that the main logical operator in &not;(P &rarr; Q) is the &not;. Hence, 
 
 If you're not sure how to begin, start by doing universal elimination (if that's an option). In 10, you can do universal elimination with the sentence on line 1 and the one on line 2.
 
-~~~{.ProofChecker .ForallxQLPlus options="fonts tabindent" guides="fitch" points="20" late-credit="20"}
+~~~{.ProofChecker .ForallxQLPlus options="fonts tabindent" guides="fitch" points="20" late-credit="15"}
 10 AzRz, Ay(Sy <-> Ry), Sa -> Wa :|-: ExWx
 ~~~ 
 
