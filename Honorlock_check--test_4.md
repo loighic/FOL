@@ -19,7 +19,6 @@ These are optional.
 4 AxQx :|-: AzQz
 ~~~
 
-
 <p>&copy; <script>document.write(new Date().getFullYear())</script> Gregory Scott Johnson</p>
  
 ---
